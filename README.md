@@ -105,7 +105,7 @@ Random Forest	~0.82	~0.86
 
 (Note: Exact results may vary slightly due to random train-test splits.)
 
-**🔍 Top 5 Factors Influencing Churn**
+**Top 5 Factors Influencing Churn**
 
 Based on Random Forest feature importance:
 
